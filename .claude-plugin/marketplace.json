@@ -1,0 +1,6 @@
+{
+  "name": "usage-history",
+  "description": "Keeps your Claude Code token totals across reinstalls and computers.",
+  "owner": { "name": "Lochana Dahanayake" },
+  "plugins": [{ "name": "usage-history", "source": "./" }]
+}

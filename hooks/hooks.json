@@ -1,0 +1,4 @@
+{
+  "description": "Saves token counts after each turn and answers /usage-history",
+  "modules": ["./register.tsx"]
+}

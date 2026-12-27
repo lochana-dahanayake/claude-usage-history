@@ -1,0 +1,16 @@
+{
+  "name": "usage-history",
+  "version": "0.1.0",
+  "description": "Keeps your Claude Code token totals in a folder you choose, so they outlast a reinstall and add up across computers. /usage-history shows them.",
+  "author": { "name": "Lochana Dahanayake" },
+  "license": "MIT",
+  "userConfig": {
+    "folder": {
+      "type": "string",
+      "title": "History folder",
+      "description": "Where totals are saved. Use a synced folder, or a clone of a private Git repository, to keep them after a reinstall. A Git clone is pulled and pushed for you.",
+      "required": false,
+      "default": "~/claude-usage-history"
+    }
+  }
+}
